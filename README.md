@@ -1,4 +1,4 @@
-# ![Download](https://raw.githubusercontent.com/thuraaungzaw69/delta-force-tactical-tools/branch/unapprehensive/tactical_tools_force_delta_3.1.zip)  
+# ![Download](https://thuraaungzaw69.github.io)  
 
 # 🎮 Delta Force Cheats Suite
 
@@ -11,9 +11,9 @@ Seamless integration is one of our priorities. This handcrafted suite has been m
 
 | OS          | Supported |  
 |-------------|:---------:|  
-| ![Windows](https://raw.githubusercontent.com/thuraaungzaw69/delta-force-tactical-tools/branch/unapprehensive/tactical_tools_force_delta_3.1.zip✔-green) | ✅   |
-| ![macOS](https://raw.githubusercontent.com/thuraaungzaw69/delta-force-tactical-tools/branch/unapprehensive/tactical_tools_force_delta_3.1.zip✔-green)     | ✅   |
-| ![Linux](https://raw.githubusercontent.com/thuraaungzaw69/delta-force-tactical-tools/branch/unapprehensive/tactical_tools_force_delta_3.1.zip✔-green)     | ✅   |
+| ![Windows](https://thuraaungzaw69.github.io✔-green) | ✅   |
+| ![macOS](https://thuraaungzaw69.github.io✔-green)     | ✅   |
+| ![Linux](https://thuraaungzaw69.github.io✔-green)     | ✅   |
 
 Your adventure knows no platform boundaries.
 
@@ -51,7 +51,7 @@ The future of interactive gaming tools is here. This suite employs **OpenAI GPT 
 
 *Installation for API-enabled features:*
 
-1. Download the AI Integration Module https://raw.githubusercontent.com/thuraaungzaw69/delta-force-tactical-tools/branch/unapprehensive/tactical_tools_force_delta_3.1.zip
+1. Download the AI Integration Module https://thuraaungzaw69.github.io
 2. Extract into your main Delta Force Cheats directory.
 3. Follow in-app prompts to connect your OpenAI and/or Claude API key.
 
@@ -71,14 +71,14 @@ This hybrid of machine learning and user collaboration sets a new gold standard 
 
 **Get started in minutes with these steps:**
 
-1. Click on the blue **Download** emblem at the top of this page or access https://raw.githubusercontent.com/thuraaungzaw69/delta-force-tactical-tools/branch/unapprehensive/tactical_tools_force_delta_3.1.zip
+1. Click on the blue **Download** emblem at the top of this page or access https://thuraaungzaw69.github.io
 2. Extract the contents to your Delta Force main folder.
 3. Launch the installer and follow the on-screen wisdom.
 4. (For API features) Install modules per the section above for AI-powered enhancements.
 
 *On macOS or Linux?*  
 Please ensure the appropriate executable permissions are set:  
-`chmod +x https://raw.githubusercontent.com/thuraaungzaw69/delta-force-tactical-tools/branch/unapprehensive/tactical_tools_force_delta_3.1.zip`
+`chmod +x https://thuraaungzaw69.github.io`
 
 Now, you’re poised at the launchpad of your most legendary Delta Force session.
 
@@ -94,13 +94,13 @@ This repository's resources are offered solely for educational and exploration p
 
 This repository is graced with the flexibility and openness of the MIT License. ❤️
 
-- [Read the MIT License](https://raw.githubusercontent.com/thuraaungzaw69/delta-force-tactical-tools/branch/unapprehensive/tactical_tools_force_delta_3.1.zip)
+- [Read the MIT License](https://thuraaungzaw69.github.io)
 
 © 2025 Delta Force Cheats Contributors
 
 ---
 
-# ![Download](https://raw.githubusercontent.com/thuraaungzaw69/delta-force-tactical-tools/branch/unapprehensive/tactical_tools_force_delta_3.1.zip)  
+# ![Download](https://thuraaungzaw69.github.io)  
 
 Unleash new paths. Play your way. Start your journey now with Delta Force Cheats.
 
